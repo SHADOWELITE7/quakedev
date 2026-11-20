@@ -1,7 +1,17 @@
 ---- vis / ericw-tools v0.18.1-32-g6660c5f ----
 running with 32 threads
 testlevel = 4
-LoadBSPFile: 'se730M1.bsp'
+LoadBSPFile: 'se7_survival_map_1.bsp'
 BSP is version 29
-LoadPortals: couldn't read se730M1.prt
-No vising performed.
+     1 leafs
+     0 portals
+Calculating Base Vis:
+
+Calculating Full Vis:
+
+average leafs visible: 1
+c_noclip: 0
+c_chains: 0
+visdatasize:1  compressed from 1
+Writing se7_survival_map_1.bsp as BSP version 29
+  0.0 seconds elapsed
