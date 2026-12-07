@@ -4,8 +4,8 @@ Output file: se7_survival_map_1.bsp
 
 ---- LoadMapFile ----
 *** WARNING 06: No info_player_deathmatch entities in level
-           36 faces
-            6 brushes
+           48 faces
+            8 brushes
             2 entities
             1 unique texnames
             6 texinfo
@@ -15,50 +15,50 @@ Opened WAD: E:/My_Workspace/quakedev/wad/START.WAD
 Opened WAD: E:/My_Workspace/quakedev/wad/prototype_1_2.wad
 Processing hull 0...
 ---- Brush_LoadEntity ----
-            6 brushes
-           12 planes
+            8 brushes
+           18 planes
 ---- CSGFaces ----
-           36 brushfaces
-           24 csgfaces
-           12 mergedfaces
+           48 brushfaces
+           39 csgfaces
+           27 mergedfaces
 ---- SolidBSP ----
-           24 split nodes
-            6 solid leafs
-           19 empty leafs
+           62 split nodes
+           19 solid leafs
+           44 empty leafs
             0 water leafs
             0 detail leafs
             0 detail illusionary leafs
             0 detail fence leafs
             0 illusionary visblocker leafs
-         8604 leaffaces
-         8604 nodefaces
+         8893 leaffaces
+         8893 nodefaces
 ---- Portalize ----
-           19 vis leafs
-           19 vis clusters
-           48 vis portals
+           44 vis leafs
+           44 vis clusters
+          106 vis portals
 ---- FillOutside ----
-           18 outleafs
+           39 outleafs
 ---- MergeAll ----
-            6 mergefaces
+           20 mergefaces
 ---- SolidBSP ----
-            6 split nodes
-            6 solid leafs
-            1 empty leafs
+           23 split nodes
+           19 solid leafs
+            5 empty leafs
             0 water leafs
             0 detail leafs
             0 detail illusionary leafs
             0 detail fence leafs
             0 illusionary visblocker leafs
-         4124 leaffaces
-         4124 nodefaces
+         4250 leaffaces
+         4250 nodefaces
 ---- Portalize ----
-            1 vis leafs
-            1 vis clusters
-            0 vis portals
+            5 vis leafs
+            5 vis clusters
+            7 vis portals
 ---- Tjunc ----
-          332 world edges
-         8652 edge points
-          144 edges added by tjunctions
+          398 world edges
+         9065 edge points
+          314 edges added by tjunctions
             0 faces added by tjunctions
 ---- MakeFaceEdges ----
 ---- GrowRegions ----
@@ -69,20 +69,20 @@ Processing hull 2...
 *** WARNING 16: Texture __TB_empty not found
 ---- WriteBSPFile ----
 Wrote se7_survival_map_1.bsp
-           28 planes              560
-         4198 vertexes          50376
-            6 nodes               144
+           45 planes              900
+         4409 vertexes          52908
+           23 nodes               552
             6 texinfo             240
-         4124 faces             82480
-           48 clipnodes           384
-            2 leafs                56
-         4124 marksurfaces       8248
-        16640 surfedges         66560
-         8321 edges             33284
+         4250 faces             85000
+          123 clipnodes           984
+            6 leafs               168
+         4250 marksurfaces       8500
+        17314 surfedges         69256
+         8658 edges             34632
             1 textures              8
               lightdata             0
               visdata               0
-              entdata             254
+              entdata             267
 
-0.065 seconds elapsed
-Peak memory usage: 19424776 (18.5M)
+0.083 seconds elapsed
+Peak memory usage: 17112816 (16.3M)

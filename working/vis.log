@@ -3,15 +3,17 @@ running with 32 threads
 testlevel = 4
 LoadBSPFile: 'se7_survival_map_1.bsp'
 BSP is version 29
-     1 leafs
-     0 portals
+     5 leafs
+     7 portals
 Calculating Base Vis:
-
+0....1....2....3....4....5....6....7....8....9.
 Calculating Full Vis:
-
-average leafs visible: 1
+0....1....2....3....4....5....6....7....8....9.
+WARNING: Leaf portals saw into leaf (3)
+WARNING: Leaf portals saw into leaf (4)
+average leafs visible: 5
 c_noclip: 0
-c_chains: 0
-visdatasize:1  compressed from 1
+c_chains: 48
+visdatasize:5  compressed from 5
 Writing se7_survival_map_1.bsp as BSP version 29
   0.0 seconds elapsed
